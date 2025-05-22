@@ -1,8 +1,6 @@
 2. 🏗️ Solution Architecture on Databricks
 🔷 High-Level Architecture
-plaintext
-Copy
-Edit
+
                    +------------------------+
                    |   Telecom Data Sources |
                    | (CDRs, CRM, OSS/BSS)   |
