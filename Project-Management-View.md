@@ -14,3 +14,16 @@ Scaling & Iteration | Expand use cases, real-time streaming, user feedback loops
 </div></div><!--EndFragment-->
 </body>
 </html>
+
+✅ KPIs to Track
+Churn rate reduction
+
+Mean time to detect/resolution (MTTD/MTTR) on network anomalies
+
+ARPU lift through personalization
+
+Data pipeline latency
+
+Model training & serving throughput
+
+Data quality metrics (completeness, accuracy)
